@@ -1,0 +1,4 @@
+﻿  lab8_1iter.cpp
+C:\Users\maks\source\repos\lab8_1iter\lab8_1iter\lab8_1iter.cpp(8,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\maks\source\repos\lab8_1iter\lab8_1iter\lab8_1iter.cpp(22,13): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  lab8_1iter.vcxproj -> C:\Users\maks\source\repos\lab8_1iter\x64\Debug\lab8_1iter.exe
